@@ -1,0 +1,322 @@
+[
+  {
+    "slug": "polyester-buttons",
+    "title": "Polyester buttons",
+    "group": "Buttons & fastenings",
+    "kicker": "Colour, pattern & character",
+    "description": "Explore patterned, solid-colour and marbled looks for shirts, tailoring and casualwear.",
+    "image": "assets/products/polyester-buttons-studio.webp",
+    "thumb": "assets/products/polyester-buttons-studio-thumb.webp",
+    "originalImage": "assets/products/polyester-buttons.webp"
+  },
+  {
+    "slug": "jeans-buttons",
+    "title": "Jeans buttons",
+    "group": "Buttons & fastenings",
+    "kicker": "Denim with a signature",
+    "description": "Metal faces, embossed details and contrasting finishes for denim and workwear.",
+    "image": "assets/products/jeans-buttons-studio.webp",
+    "thumb": "assets/products/jeans-buttons-studio-thumb.webp",
+    "originalImage": "assets/products/jeans-buttons.webp"
+  },
+  {
+    "slug": "buckles",
+    "title": "Buckles",
+    "group": "Hardware & belts",
+    "kicker": "Shape meets function",
+    "description": "Explore frame shapes and metallic finishes for belts, straps and garment details.",
+    "image": "assets/products/buckles-studio.webp",
+    "thumb": "assets/products/buckles-studio-thumb.webp",
+    "originalImage": "assets/products/buckles.webp"
+  },
+  {
+    "slug": "snap-buttons",
+    "title": "Snap buttons",
+    "group": "Buttons & fastenings",
+    "kicker": "A considered closure",
+    "description": "A selection of cap styles and finishes, with components shown for a closer look.",
+    "image": "assets/products/snap-buttons-studio.webp",
+    "thumb": "assets/products/snap-buttons-studio-thumb.webp",
+    "originalImage": "assets/products/snap-buttons.webp"
+  },
+  {
+    "slug": "metal-buttons",
+    "title": "Metal buttons",
+    "group": "Buttons & fastenings",
+    "kicker": "Definition in every detail",
+    "description": "Sew-through metal styles with textured faces and varied surface treatments.",
+    "image": "assets/products/metal-buttons-studio.webp",
+    "thumb": "assets/products/metal-buttons-studio-thumb.webp",
+    "originalImage": "assets/products/metal-buttons.webp"
+  },
+  {
+    "slug": "shank-buttons",
+    "title": "Shank buttons",
+    "group": "Buttons & fastenings",
+    "kicker": "A decorative focal point",
+    "description": "Dimensional faces, decorative patterns and jewel-like accents for statement details.",
+    "image": "assets/products/shank-buttons-studio.webp",
+    "thumb": "assets/products/shank-buttons-studio-thumb.webp",
+    "originalImage": "assets/products/shank-buttons.webp"
+  },
+  {
+    "slug": "prong-snaps",
+    "title": "Prong snaps",
+    "group": "Buttons & fastenings",
+    "kicker": "Colourful fastening details",
+    "description": "Ring and cap styles in a selection of colours and metallic looks.",
+    "image": "assets/products/prong-snaps-studio.webp",
+    "thumb": "assets/products/prong-snaps-studio-thumb.webp",
+    "originalImage": "assets/products/prong-snaps.webp"
+  },
+  {
+    "slug": "rivets",
+    "title": "Rivets",
+    "group": "Buttons & fastenings",
+    "kicker": "The finishing touch for denim",
+    "description": "Small metal details in a range of cap shapes and surface finishes.",
+    "image": "assets/products/rivets-studio.webp",
+    "thumb": "assets/products/rivets-studio-thumb.webp",
+    "originalImage": "assets/products/rivets.webp"
+  },
+  {
+    "slug": "two-part-studs",
+    "title": "Two-part studs",
+    "group": "Buttons & fastenings",
+    "kicker": "A coordinated construction",
+    "description": "Explore paired components and decorative faces for garment fastening details.",
+    "image": "assets/products/two-part-studs-studio.webp",
+    "thumb": "assets/products/two-part-studs-studio-thumb.webp",
+    "originalImage": "assets/products/two-part-studs.webp"
+  },
+  {
+    "slug": "rubber-buttons",
+    "title": "Rubber buttons",
+    "group": "Buttons & fastenings",
+    "kicker": "Texture with personality",
+    "description": "A colourful selection of moulded button designs and textured surfaces.",
+    "image": "assets/products/rubber-buttons-studio.webp",
+    "thumb": "assets/products/rubber-buttons-studio-thumb.webp",
+    "originalImage": "assets/products/rubber-buttons.webp"
+  },
+  {
+    "slug": "hook-bar",
+    "title": "Hook & bar",
+    "group": "Buttons & fastenings",
+    "kicker": "Discreet fastening",
+    "description": "Compact metal closure components for trousers, skirts and tailoring.",
+    "image": "assets/products/hook-bar-studio.webp",
+    "thumb": "assets/products/hook-bar-studio-thumb.webp",
+    "originalImage": "assets/products/hook-bar.webp"
+  },
+  {
+    "slug": "hook-eye",
+    "title": "Hook & eye",
+    "group": "Buttons & fastenings",
+    "kicker": "Small-scale precision",
+    "description": "Explore closure shapes for garment openings and concealed fastening details.",
+    "image": "assets/products/hook-eye-studio.webp",
+    "thumb": "assets/products/hook-eye-studio-thumb.webp",
+    "originalImage": "assets/products/hook-eye.webp"
+  },
+  {
+    "slug": "eyelets",
+    "title": "Eyelets",
+    "group": "Hardware & belts",
+    "kicker": "Framing the detail",
+    "description": "Round and shaped openings in a range of colours and metallic surfaces.",
+    "image": "assets/products/eyelets-studio.webp",
+    "thumb": "assets/products/eyelets-studio-thumb.webp",
+    "originalImage": "assets/products/eyelets.webp"
+  },
+  {
+    "slug": "d-rings",
+    "title": "D-rings",
+    "group": "Hardware & belts",
+    "kicker": "A versatile connection",
+    "description": "Explore ring shapes and finishes for straps, belts and accessory detailing.",
+    "image": "assets/products/d-rings-studio.webp",
+    "thumb": "assets/products/d-rings-studio-thumb.webp",
+    "originalImage": "assets/products/d-rings.webp"
+  },
+  {
+    "slug": "rings-sliders",
+    "title": "Rings & sliders",
+    "group": "Hardware & belts",
+    "kicker": "Adjustable by design",
+    "description": "Circular, rectangular and slider components for strap and garment applications.",
+    "image": "assets/products/rings-sliders-studio.webp",
+    "thumb": "assets/products/rings-sliders-studio-thumb.webp",
+    "originalImage": "assets/products/rings-sliders.webp"
+  },
+  {
+    "slug": "clasps",
+    "title": "Clasps",
+    "group": "Hardware & belts",
+    "kicker": "A polished connection",
+    "description": "Metal clasp and connector styles for straps and accessory assemblies.",
+    "image": "assets/products/clasps-studio.webp",
+    "thumb": "assets/products/clasps-studio-thumb.webp",
+    "originalImage": "assets/products/clasps.webp"
+  },
+  {
+    "slug": "bag-hardware",
+    "title": "Bag hardware",
+    "group": "Hardware & belts",
+    "kicker": "Built around the bag",
+    "description": "A coordinated selection of clips, adjusters, rings and closure hardware.",
+    "image": "assets/products/bag-hardware-studio.webp",
+    "thumb": "assets/products/bag-hardware-studio-thumb.webp",
+    "originalImage": "assets/products/bag-hardware.webp"
+  },
+  {
+    "slug": "belt-accessories",
+    "title": "Belt accessories",
+    "group": "Hardware & belts",
+    "kicker": "Details that bring it together",
+    "description": "Decorative connectors and metal details for belt and strap designs.",
+    "image": "assets/products/belt-accessories-studio.webp",
+    "thumb": "assets/products/belt-accessories-studio-thumb.webp",
+    "originalImage": "assets/products/belt-accessories.webp"
+  },
+  {
+    "slug": "belts",
+    "title": "Belts",
+    "group": "Hardware & belts",
+    "kicker": "Complete the silhouette",
+    "description": "Explore finished belt looks, from woven texture to statement buckles.",
+    "image": "assets/products/belts-studio.webp",
+    "thumb": "assets/products/belts-studio-thumb.webp",
+    "originalImage": "assets/products/belts.webp"
+  },
+  {
+    "slug": "chains",
+    "title": "Chains",
+    "group": "Hardware & belts",
+    "kicker": "Movement, shine & structure",
+    "description": "A selection of link proportions and decorative chain profiles.",
+    "image": "assets/products/chains-studio.webp",
+    "thumb": "assets/products/chains-studio-thumb.webp",
+    "originalImage": "assets/products/chains.webp"
+  },
+  {
+    "slug": "cord-stoppers",
+    "title": "Cord stoppers",
+    "group": "Trims & embellishments",
+    "kicker": "Control the fit",
+    "description": "Moulded and metal cord-lock styles for drawcord applications.",
+    "image": "assets/products/cord-stoppers-studio.webp",
+    "thumb": "assets/products/cord-stoppers-studio-thumb.webp",
+    "originalImage": "assets/products/cord-stoppers.webp"
+  },
+  {
+    "slug": "cord-tips-ends",
+    "title": "Cord tips & ends",
+    "group": "Trims & embellishments",
+    "kicker": "Finish every end",
+    "description": "Metallic and coloured tip shapes to complete cords and garment ties.",
+    "image": "assets/products/cord-tips-ends-studio.webp",
+    "thumb": "assets/products/cord-tips-ends-studio-thumb.webp",
+    "originalImage": "assets/products/cord-tips-ends.webp"
+  },
+  {
+    "slug": "accessory-components",
+    "title": "Accessory components",
+    "group": "Trims & embellishments",
+    "kicker": "More ways to finish",
+    "description": "A selection of small components for garment and accessory design.",
+    "image": "assets/products/accessory-components-studio.webp",
+    "thumb": "assets/products/accessory-components-studio-thumb.webp",
+    "originalImage": "assets/products/accessory-components.webp"
+  },
+  {
+    "slug": "beads",
+    "title": "Beads",
+    "group": "Trims & embellishments",
+    "kicker": "Colour, texture & dimension",
+    "description": "Decorative bead shapes and surface effects for creative trim details.",
+    "image": "assets/products/beads-studio.webp",
+    "thumb": "assets/products/beads-studio-thumb.webp",
+    "originalImage": "assets/products/beads.webp"
+  },
+  {
+    "slug": "stone-set-details",
+    "title": "Stone-set details",
+    "group": "Trims & embellishments",
+    "kicker": "A touch of brilliance",
+    "description": "Reflective accents and decorative settings for eye-catching garment details.",
+    "image": "assets/products/stone-set-details-studio.webp",
+    "thumb": "assets/products/stone-set-details-studio-thumb.webp",
+    "originalImage": "assets/products/stone-set-details.webp"
+  },
+  {
+    "slug": "fabric-covered-trims",
+    "title": "Fabric-covered trims",
+    "group": "Trims & embellishments",
+    "kicker": "Texture in harmony",
+    "description": "Covered buckles and buttons that bring fabric texture into the accessory.",
+    "image": "assets/products/fabric-covered-trims-studio.webp",
+    "thumb": "assets/products/fabric-covered-trims-studio-thumb.webp",
+    "originalImage": "assets/products/fabric-covered-trims.webp"
+  },
+  {
+    "slug": "lace-trims",
+    "title": "Lace trims",
+    "group": "Trims & embellishments",
+    "kicker": "A softer finishing detail",
+    "description": "Delicate lace patterns and textured edging for garment decoration.",
+    "image": "assets/products/lace-trims-studio.webp",
+    "thumb": "assets/products/lace-trims-studio-thumb.webp",
+    "originalImage": "assets/products/lace-trims.webp"
+  },
+  {
+    "slug": "metal-badges",
+    "title": "Metal badges",
+    "group": "Branding & labels",
+    "kicker": "Make the identity tangible",
+    "description": "Embossed and decorative metal badge styles for a distinctive finishing detail.",
+    "image": "assets/products/metal-badges-studio.webp",
+    "thumb": "assets/products/metal-badges-studio-thumb.webp",
+    "originalImage": "assets/products/metal-badges.webp"
+  },
+  {
+    "slug": "leather-badges",
+    "title": "Leather badges",
+    "group": "Branding & labels",
+    "kicker": "Branding with texture",
+    "description": "Patch shapes and embossed surface details for denim and accessories.",
+    "image": "assets/products/leather-badges-studio.webp",
+    "thumb": "assets/products/leather-badges-studio-thumb.webp",
+    "originalImage": "assets/products/leather-badges.webp"
+  },
+  {
+    "slug": "tags",
+    "title": "Tags",
+    "group": "Branding & labels",
+    "kicker": "Carry the identity",
+    "description": "Decorative tag styles with attachment cords and metallic details.",
+    "image": "assets/products/tags-studio.webp",
+    "thumb": "assets/products/tags-studio-thumb.webp",
+    "originalImage": "assets/products/tags.webp"
+  },
+  {
+    "slug": "zipper-pullers",
+    "title": "Zipper pullers",
+    "group": "Zippers & pullers",
+    "kicker": "A detail you can feel",
+    "description": "Cord loops and pull shapes that add character to an everyday closure.",
+    "image": "assets/products/zipper-pullers-studio.webp",
+    "thumb": "assets/products/zipper-pullers-studio-thumb.webp",
+    "originalImage": "assets/products/zipper-pullers.webp"
+  },
+  {
+    "slug": "zippers",
+    "title": "Zippers",
+    "group": "Zippers & pullers",
+    "kicker": "A complete closure",
+    "description": "Explore tape colours, teeth profiles and coordinated pull details.",
+    "image": "assets/products/zippers-studio.webp",
+    "thumb": "assets/products/zippers-studio-thumb.webp",
+    "originalImage": "assets/products/zippers.webp"
+  }
+]

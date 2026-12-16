@@ -67,7 +67,7 @@ const floorCategories = Array.from(document.querySelectorAll('.floor-category'))
 floorCategories.forEach(button => {
   button.addEventListener('click', () => {
     const open = button.getAttribute('aria-expanded') !== 'true';
-    floorCategories.forEach(item => {
+    floorCategories.filter(item => item.closest('.factory-panel') === button.closest('.factory-panel')).forEach(item => {
       const selected = item === button && open;
       item.setAttribute('aria-expanded', String(selected));
       document.getElementById(item.getAttribute('aria-controls')).hidden = !selected;

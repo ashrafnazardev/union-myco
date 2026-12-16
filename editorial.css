@@ -349,3 +349,7 @@ h2{font-family:'Manrope',sans-serif;font-size:clamp(30px,3.4vw,48px);font-weight
 .floor-category[aria-expanded="true"] small,.floor-category:hover small{color:#37545a}
 .floor-category-panel{margin-top:16px}.floor-category-panel[hidden]{display:none!important}
 @media(max-width:600px){.floor-category{flex:0 0 auto;padding:10px 14px;min-height:58px}.floor-category-bar{gap:8px}}
+
+/* Bangladesh factory photographs */
+#factory-bangladesh .bangladesh-featured{grid-template-columns:repeat(3,minmax(0,1fr))}#factory-bangladesh .bangladesh-featured .floor-photo:first-child{grid-row:auto}#factory-bangladesh .bangladesh-featured .floor-photo:first-child a{min-height:0;flex:none}#factory-bangladesh .bangladesh-featured .floor-photo:first-child img{position:static;height:auto}#factory-bangladesh .bangladesh-featured img{aspect-ratio:4/3;object-fit:cover}#factory-bangladesh h4{margin:24px 0 0;font-size:1.125rem}@media(max-width:600px){#factory-bangladesh .bangladesh-featured{grid-template-columns:1fr}}
+#factory-bangladesh h3{font-size:1.5rem;margin:0 0 12px}#factory-bangladesh .floor-photo a{display:block;position:relative;aspect-ratio:4/3;min-height:0;background:#15282e}#factory-bangladesh .floor-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}#factory-bangladesh .bangladesh-featured .floor-photo:first-child img{position:absolute;height:100%}
